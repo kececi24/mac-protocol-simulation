@@ -73,7 +73,9 @@ Running the executable performs:
 - `sim.c` — Complete C11 simulator source code.
 - `results.csv` — Generated simulation results (16-column header + 9 experiment rows).
 - `plot_results.py` — Optional Python/matplotlib script to generate PNG charts in `report/figures/`.
-- `report/main.tex` — LaTeX report template with placeholders for your own answers, analysis, and plots.
+- `report/main.tex` — Completed LaTeX report source.
+- `report/main.pdf` — Compiled PDF report.
+- `report/figures/` — Generated PNG plots embedded in the report.
 - `docs/MAC_Protocol_Simulation_Student_Guide.docx` — Assignment specification.
 
 ## Generating Plots (Optional)
